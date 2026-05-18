@@ -1,0 +1,14 @@
+C:\SistemaTienda\bin\Debug\net10.0\SistemaTienda.exe
+C:\SistemaTienda\bin\Debug\net10.0\SistemaTienda.deps.json
+C:\SistemaTienda\bin\Debug\net10.0\SistemaTienda.runtimeconfig.json
+C:\SistemaTienda\bin\Debug\net10.0\SistemaTienda.dll
+C:\SistemaTienda\bin\Debug\net10.0\SistemaTienda.pdb
+C:\SistemaTienda\obj\Debug\net10.0\SistemaTienda.GeneratedMSBuildEditorConfig.editorconfig
+C:\SistemaTienda\obj\Debug\net10.0\SistemaTienda.AssemblyInfoInputs.cache
+C:\SistemaTienda\obj\Debug\net10.0\SistemaTienda.AssemblyInfo.cs
+C:\SistemaTienda\obj\Debug\net10.0\SistemaTienda.csproj.CoreCompileInputs.cache
+C:\SistemaTienda\obj\Debug\net10.0\SistemaTienda.dll
+C:\SistemaTienda\obj\Debug\net10.0\refint\SistemaTienda.dll
+C:\SistemaTienda\obj\Debug\net10.0\SistemaTienda.pdb
+C:\SistemaTienda\obj\Debug\net10.0\SistemaTienda.genruntimeconfig.cache
+C:\SistemaTienda\obj\Debug\net10.0\ref\SistemaTienda.dll
